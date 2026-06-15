@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Amor</title>
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#fotos">Nossas Fotos</a></li>
+            <li><a href="#mensagem">Mensagem</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h1>Bem vinda meu amorzinho, eu fiz isso especialmentepra voce </h1>
+    <p>Todo dia eu vivo uma experiencia com você do meu lado e isso me faz a pessoa mais feliz do mundo</p>
+</section>
+
+<section id="fotos">
+    <h2 class="titulo">Eu fiz essa seção especialmente para tudo que nos representa</h2>
+
+    <div class="galeria">
+
+        <div class="card">
+            <img src="R e W.webp" alt="Foto 1">
+            <div class="frase">
+                Waguri e Rintarou representando como nós nos amamos mesmo com as dificuldades do dia a dia
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="E e C.jpg" alt="Foto 2">
+            <div class="frase">
+                Ellie e Carl representando o quanto eu te amo e o quanto eu sinto sua falta todos os dias 
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="C e W.jpg" alt="Foto 3">
+            <div class="frase">
+                Coraline e Wybie representando como a gente se ajuda nas situações mais dificeis
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="C e M.jpg" alt="Foto 4">
+            <div class="frase">
+                Chester e mandy representando como eu demonstro meu amor por voce atraves de provocações
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="mensagem">
+    <h2 class="titulo">Ultima coisa antes de voce fechar o site</h2>
+
+    <div class="carta">
+        <p>
+            Minha princesa,
+            <br><br>
+           Hoje é o dia em que se comemora o quanto nós nos amamos, e tambem o dia em que eu mostro ainda mais para voce o quanto você é importante para mim, sem voce eu não vivo e por mais que eu te estresse e te provoque eu te amo muito, e você é a pessoa mais importante do mundo para mim, eu vou te ajudar a vencer a depressão e a ser feliz denovo para a gente poder ter um futuro invrivel juntos, Eu te amo muito meu amor
+            <br><br>
+            Que nos dois possamos ficar juntos pela eternidade meu amor
+            <br><br>
+            Eu te amo mais do que tudo nesse mundo meu amor
+        </p>
+    </div>
+</section>
+
+<footer>
+    Fiz isso com paixão e carinho, eu faria um jogo mas eu não aprendi ainda a fazer isso então fiz o que eu sabia fazer
+</footer>
+
+<script>
+
+// Rolagem suave do menu
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function(e){
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute('href'))
+        .scrollIntoView({
+            behavior:'smooth'
+        });
+    });
+});
+
+</script>
+
+</body>
+</html>
